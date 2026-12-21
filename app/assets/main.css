@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@layer components {
+  .shell { @apply mx-auto max-w-3xl space-y-5 px-4 py-6 sm:py-10; }
+  .panel { @apply space-y-4 rounded-xl border border-default bg-default p-4 sm:p-5; }
+  .actions { @apply flex flex-wrap items-center gap-2; }
+  .stack { @apply space-y-3; }
+  .fields { @apply grid grid-cols-1 gap-3 sm:grid-cols-2; }
+  .muted { @apply text-sm text-muted; }
+  .error { @apply rounded-lg bg-error/10 p-3 text-error; }
+  h1 { @apply text-2xl font-bold sm:text-3xl; }
+  h2 { @apply text-lg font-semibold; }
+}
