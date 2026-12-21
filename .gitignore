@@ -154,4 +154,8 @@ vite.config.ts.timestamp-*
 # Nx (https://nx.dev/)
 .nx/cache
 .nx/workspace-data
+
+# Local SQLite data
+/data/
+!.env.example
 .nx/migrate-runs

@@ -1,0 +1,55 @@
+{
+  "name": "tannen-tracker",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/migrate.mjs && nuxt dev",
+    "build": "nuxt build",
+    "lint": "eslint .",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",
+    "start": "node .output/server/index.mjs",
+    "test": "pnpm test:unit && pnpm test:integration",
+    "test:unit": "node --test tests/unit/*.test.mjs && pnpm test:components",
+    "test:components": "vitest run",
+    "test:integration": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@nuxt/ui": "4.13.3",
+    "@nuxtjs/i18n": "10.8.0",
+    "better-sqlite3": "12.11.1",
+    "drizzle-orm": "0.45.4",
+    "h3": "1.15.11",
+    "leaflet": "1.9.4",
+    "luxon": "3.7.2",
+    "nuxt": "4.7.1",
+    "nuxt-auth-utils": "0.5.34",
+    "tailwindcss": "4.3.5",
+    "vue": "3.5.48",
+    "vue-router": "5.7.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "1.17.0",
+    "@nuxt/test-utils": "4.5.0",
+    "@types/better-sqlite3": "7.6.13",
+    "@types/leaflet": "1.9.23",
+    "@types/luxon": "3.7.6",
+    "@types/node": "26.6.12",
+    "@vue/test-utils": "2.6.0",
+    "drizzle-kit": "0.31.11",
+    "eslint": "10.17.0",
+    "happy-dom": "21.0.4",
+    "nitropack": "2.14.0",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "vue-tsc": "3.4.4"
+  }
+}

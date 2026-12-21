@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="78" viewBox="0 0 202 78">
+  <title>Tannen-Tracker</title>
+  <style>
+    .name { fill: #15803d; }
+    .suffix { fill: #3d4652; }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #4ade80; }
+      .suffix { fill: #d1d5db; }
+    }
+  </style>
+  <g transform="translate(2 2) scale(.75) translate(-15 -21)">
+    <path
+      fill="#4ade80"
+      fill-rule="evenodd"
+      d="M27 27Q64 18 101 27Q107 29 103 34L87 53H94Q100 53 96 59L80 76H84Q90 76 86 82L68 106Q64 111 60 106L42 82Q38 76 44 76H48L32 59Q28 53 34 53H41L25 34Q21 29 27 27ZM55 45A9 9 0 1 0 73 45A9 9 0 1 0 55 45Z"
+    />
+    <polygon fill="#fbbf24" points="64,118 60.8,109.5 51.6,109 58.8,103.3 56.4,94.5 64,99.5 71.6,94.5 69.2,103.3 76.4,109 67.2,109.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="28" letter-spacing="-.6">
+    <text class="name" x="83" y="34" font-weight="700">Tannen</text>
+    <text class="suffix" x="83" y="62" font-weight="500">Tracker</text>
+  </g>
+</svg>
