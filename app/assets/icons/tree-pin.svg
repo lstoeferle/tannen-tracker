@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="19 19 90 90">
+  <path d="M27 27 Q64 18 101 27 Q107 29 103 34 L87 53 H94 Q100 53 96 59
+    L80 76 H84 Q90 76 86 82 L68 106 Q64 111 60 106 L42 82
+    Q38 76 44 76 H48 L32 59 Q28 53 34 53 H41 L25 34 Q21 29 27 27 Z" />
+  <text x="64" y="46" font-size="__FONT_SIZE__" text-anchor="middle" dominant-baseline="central">__LABEL__</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow-left" viewBox="0 0 24 24">
+    <path d="M19 12H5m7 7-7-7 7-7" />
+  </symbol>
+  <symbol id="arrow-right" viewBox="0 0 24 24">
+    <path d="M5 12h14m-7-7 7 7-7 7" />
+  </symbol>
+  <symbol id="chevron-down" viewBox="0 0 24 24">
+    <path d="m6 9 6 6 6-6" />
+  </symbol>
+  <symbol id="chevron-right" viewBox="0 0 24 24">
+    <path d="m9 18 6-6-6-6" />
+  </symbol>
+  <symbol id="undo" viewBox="0 0 24 24">
+    <path d="m9 13-5-5 5-5M4 8h10a6 6 0 0 1 0 12h-2" />
+  </symbol>
+  <symbol id="skip" viewBox="0 0 24 24">
+    <path d="m5 5 10 7-10 7ZM19 5v14" />
+  </symbol>
+  <symbol id="fit-route" viewBox="0 0 24 24">
+    <path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3m-5 13h3a2 2 0 0 0 2-2v-3M8 21H5a2 2 0 0 1-2-2v-3" />
+  </symbol>
+  <symbol id="active-tour" viewBox="0 0 24 24">
+    <path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0ZM15 10a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z" />
+  </symbol>
+  <symbol id="saved-tours" viewBox="0 0 24 24">
+    <path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1" />
+  </symbol>
+  <symbol id="tour-details" viewBox="0 0 24 24">
+    <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h8" />
+  </symbol>
+  <symbol id="tour-controls" viewBox="0 0 24 24">
+    <path d="M4 6h5m4 0h7M4 12h1m4 0h11M4 18h9m4 0h3" />
+    <circle cx="11" cy="6" r="2" />
+    <circle cx="7" cy="12" r="2" />
+    <circle cx="15" cy="18" r="2" />
+  </symbol>
+  <symbol id="route" viewBox="0 0 24 24">
+    <circle cx="6" cy="6" r="2" />
+    <circle cx="18" cy="18" r="2" />
+    <path d="M8 6h8a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h8" />
+  </symbol>
+  <symbol id="link" viewBox="0 0 24 24">
+    <path d="m10 14 4-4m0-3 2-2a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0m-2 3-2 2a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0" />
+  </symbol>
+  <symbol id="plus" viewBox="0 0 24 24">
+    <path d="M12 5v14M5 12h14" />
+  </symbol>
+  <symbol id="pencil" viewBox="0 0 24 24">
+    <path d="m14 6 4 4M4 20l5-1L20 8a2.8 2.8 0 0 0-4-4L5 15Z" />
+  </symbol>
+  <symbol id="trash" viewBox="0 0 24 24">
+    <path d="M3 6h18M9 6V3h6v3M5 6l1 13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-13M10 10v7m4-7v7" />
+  </symbol>
+  <symbol id="install" viewBox="0 0 24 24">
+    <path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM12 7v7m-3-3 3 3 3-3m-4 7h2" />
+  </symbol>
+  <symbol id="locate" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="7" />
+    <circle cx="12" cy="12" r="2" />
+    <path d="M12 2v3m0 14v3M2 12h3m14 0h3" />
+  </symbol>
+  <symbol id="copy" viewBox="0 0 24 24">
+    <rect x="8" y="8" width="12" height="12" rx="2" />
+    <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+  </symbol>
+  <symbol id="drag-handle" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <circle cx="9" cy="5" r="1.5" /><circle cx="15" cy="5" r="1.5" />
+    <circle cx="9" cy="12" r="1.5" /><circle cx="15" cy="12" r="1.5" />
+    <circle cx="9" cy="19" r="1.5" /><circle cx="15" cy="19" r="1.5" />
+  </symbol>
+  <symbol id="more" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <circle cx="12" cy="5" r="2" />
+    <circle cx="12" cy="12" r="2" />
+    <circle cx="12" cy="19" r="2" />
+  </symbol>
+</svg>
